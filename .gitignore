@@ -1,0 +1,14 @@
+# Old-format parquet files (not used by current app)
+data/*_to_*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit local cache
+.streamlit/secrets.toml
+
+# Windows
+Thumbs.db
+desktop.ini
